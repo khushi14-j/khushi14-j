@@ -1,34 +1,38 @@
-### Hi there 👋, I'm Khushi Jain!!
-#### A Programmer and a Novice in Web-development.
+### Hi, I'm Khushi Jain 👋
 
-*Just started my Programming Journey!!*. Feel free to connect and collaborate.
+**Backend & AI engineer.** I build agentic AI systems, backend services and data pipelines in Python and Java.
 
-Skills: **C** / **C++** / **HTML** / **Figma** / **Canva** / **CSS**
+- 🎓 B.Tech in Electrical Engineering, IIT (BHU) Varanasi (2025)
+- 🤖 Interests: LLM agents, MCP tool servers, RAG, agent evaluation
+- 🛠️ Stack: Python, Java, Spring Boot, FastAPI, LangGraph, PostgreSQL, Kafka, AWS
+- 📫 Reach me: khushijain131415@gmail.com · [LinkedIn](https://linkedin.com/in/khushijain)
+- 😄 Pronouns: she/her
 
-# 💫 About Me:
-- 🌱 I’m currently learning **Webdev** 
-- 👯 I’m looking to collaborate on **Webdev Projects** 
-- 💬 Ask me about   **C++**, **Figma** 
-- 📫 How to reach me: khushijain131415@gmail.com 
-- 😄 Pronouns: She / her 
+## 🧰 Tech stack
 
+![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_khushi_jain_14) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/khushi-jain-35999b224) 
+## 🚀 Projects
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=khushi14-j&theme=radical&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=khushi14-j&theme=radical&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=khushi14-j&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **Expense Tracker** (`fintrack`) | Reads bank, card and UPI alerts from email and SMS and turns them into categorized spending. Self-hosted. | Python, FastAPI, Postgres, Docker |
+| **Flight Price Tracker** | Watches routes and alerts on price drops, within a ~100-calls/month API quota. | Python, FastAPI, Alembic, GitHub Actions |
+| **AgentProbe** | pytest harness that replays scenarios against LangGraph agents with MCP mock tool servers, and gates PRs on agent quality. | Python, LangGraph, MCP, pytest, GitHub Actions |
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=khushi14-j&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+## 🌐 Web projects
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- [Blog App](https://github.com/khushi14-j/Blog-App)
+- [Weather App](https://github.com/khushi14-j/Weather-app)
+- [Sorting Visualizer](https://github.com/khushi14-j/Sorting-Visualizer)
 
----
-[![](https://visitcount.itsvg.in/api?id=khushi14-j&icon=0&color=0)](https://visitcount.itsvg.in)
+## 📊 GitHub stats
 
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=khushi14-j&theme=radical&hide_border=true&include_all_commits=false&count_private=false)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khushi14-j&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
