@@ -1,38 +1,60 @@
-### Hi, I'm Khushi Jain 👋
+<div align="center">
 
-**Backend & AI engineer.** I build agentic AI systems, backend services and data pipelines in Python and Java.
+<img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=26&duration=3000&pause=800&color=7C9CFF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Khushi+Jain+👋;Backend+%26+AI+Engineer;Building+agentic+AI+systems" alt="Typing intro" />
 
-- 🎓 B.Tech in Electrical Engineering, IIT (BHU) Varanasi (2025)
-- 🤖 Interests: LLM agents, MCP tool servers, RAG, agent evaluation
-- 🛠️ Stack: Python, Java, Spring Boot, FastAPI, LangGraph, PostgreSQL, Kafka, AWS
-- 📫 Reach me: khushijain131415@gmail.com · [LinkedIn](https://linkedin.com/in/khushijain)
-- 😄 Pronouns: she/her
+<p>
+  <img src="https://img.shields.io/badge/IIT_(BHU)-B.Tech_EE_'25-2b2d42?style=for-the-badge" />
+</p>
 
-## 🧰 Tech stack
+<p>
+  <a href="https://linkedin.com/in/khushijain"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:khushijain131415@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
+</div>
 
-## 🚀 Projects
+---
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **Expense Tracker** (`fintrack`) | Reads bank, card and UPI alerts from email and SMS and turns them into categorized spending. Self-hosted. | Python, FastAPI, Postgres, Docker |
-| **Flight Price Tracker** | Watches routes and alerts on price drops, within a ~100-calls/month API quota. | Python, FastAPI, Alembic, GitHub Actions |
-| **AgentProbe** | pytest harness that replays scenarios against LangGraph agents with MCP mock tool servers, and gates PRs on agent quality. | Python, LangGraph, MCP, pytest, GitHub Actions |
+### 🧰 Stack
 
-## 🌐 Web projects
+**Languages:** ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-- [Blog App](https://github.com/khushi14-j/Blog-App)
-- [Weather App](https://github.com/khushi14-j/Weather-app)
-- [Sorting Visualizer](https://github.com/khushi14-j/Sorting-Visualizer)
+**Backend & AI:** ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square) ![MCP](https://img.shields.io/badge/-MCP-5A5A5A?style=flat-square)
 
-## 📊 GitHub stats
+**Data & Infra:** ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white)
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=khushi14-j&theme=radical&hide_border=true&include_all_commits=false&count_private=false)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khushi14-j&theme=radical&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+### 🚀 Projects
+
+<table>
+  <tr>
+    <td width="50%">
+      <h4>🧪 AgentProbe</h4>
+      pytest harness that replays scenarios against LangGraph agents and gates PRs on agent quality.<br/>
+      <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square" /> <img src="https://img.shields.io/badge/-pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+    </td>
+    <td width="50%">
+      <h4>💸 Expense Tracker</h4>
+      Turns bank, card and UPI alerts into categorized spending. Self-hosted.<br/>
+      <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h4>✈️ Flight Price Tracker</h4>
+      Price-drop alerts that stay within a ~100-calls/month API quota.<br/>
+      <img src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/-Alembic-6C757D?style=flat-square" /> <img src="https://img.shields.io/badge/-GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white" />
+    </td>
+    <td width="50%">
+      <h4>🌐 Web projects</h4>
+      <a href="https://github.com/khushi14-j/Blog-App">Blog App</a> · <a href="https://github.com/khushi14-j/Weather-app">Weather App</a> · <a href="https://github.com/khushi14-j/Sorting-Visualizer">Sorting Visualizer</a><br/>
+      <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white" /> <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+    </td>
+  </tr>
+</table>
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=khushi14-j&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khushi14-j&theme=tokyonight&hide_border=true&layout=compact" />
+</p>
