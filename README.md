@@ -22,11 +22,6 @@
 **Data & Infra:** ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white)
 
 
-### 🎨 Outside code
-
-- **Design:** I started in design and social media at IIT (BHU), so I care how things look as well as how they work.
-- **Astronomy:** Design Head of the Astronomy Club, where I directed Yuri's Night and contributed to Redshift Magazine's editorial direction.
-
 ### 🚀 Projects
 
 <table>
