@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=600&size=26&duration=3000&pause=800&color=7C9CFF&center=true&vCenter=true&width=600&lines=Hi,+I'm+Khushi+Jain+👋;Backend+%26+AI+Engineer;Building+agentic+AI+systems" alt="Typing intro" />
-
 <p>
   <img src="https://img.shields.io/badge/IIT_(BHU)-B.Tech_EE_'25-2b2d42?style=for-the-badge" />
 </p>
@@ -22,6 +20,12 @@
 **Backend & AI:** ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Spring](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square) ![MCP](https://img.shields.io/badge/-MCP-5A5A5A?style=flat-square)
 
 **Data & Infra:** ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2671E5?style=flat-square&logo=githubactions&logoColor=white)
+
+
+### 🎨 Outside code
+
+- **Design:** I started in design and social media at IIT (BHU), so I care how things look as well as how they work.
+- **Astronomy:** Design Head of the Astronomy Club, where I directed Yuri's Night and contributed to Redshift Magazine's editorial direction.
 
 ### 🚀 Projects
 
