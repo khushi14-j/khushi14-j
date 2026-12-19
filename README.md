@@ -8,11 +8,11 @@
 
 ---
 
-## 🔭 What I'm up to
+## What I'm up to
 
-- 🧠 Building production agentic AI: LangGraph orchestration, MCP tool servers and RAG on pgvector
-- 🧪 Making agents testable: **AgentProbe** replays scenarios against agents and gates pull requests on quality
-- 💸 Building tools I use myself: a self-hosted expense tracker and a flight price tracker
+- Building production agentic AI: LangGraph orchestration, MCP tool servers and RAG on pgvector
+- Making agents testable: **AgentProbe** replays scenarios against agents and gates pull requests on quality
+- Building tools I use myself: a self-hosted expense tracker and a flight price tracker
 
 ## 🧰 Stack
 
