@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-label="Projects: AgentProbe, Expense Tracker, Flight Price Tracker">
+  <rect width="1000" height="240" fill="#0d1117"/>
+  <g font-family="Inter, Helvetica, Arial, sans-serif">
+    <!-- card 1 -->
+    <rect x="8" y="8" width="316" height="224" rx="12" fill="#0d1117" stroke="#ff4fa3" stroke-width="2"/>
+    <text x="166" text-anchor="middle" y="42" fill="#f0f6fc" font-size="22" font-weight="700">AgentProbe</text>
+    <text x="166" text-anchor="middle" y="76" fill="#8b949e" font-size="15">pytest harness that</text>
+    <text x="166" text-anchor="middle" y="96" fill="#8b949e" font-size="15">replays scenarios against</text>
+    <text x="166" text-anchor="middle" y="116" fill="#8b949e" font-size="15">LangGraph agents and gates</text>
+    <text x="166" text-anchor="middle" y="136" fill="#8b949e" font-size="15">PRs on agent quality.</text>
+    <text x="166" text-anchor="middle" y="190" fill="#ff8fc4" font-size="13" font-family="Menlo, Consolas, monospace">Python · LangGraph</text>
+    <text x="166" text-anchor="middle" y="208" fill="#ff8fc4" font-size="13" font-family="Menlo, Consolas, monospace">MCP · pytest</text>
+    <!-- card 2 -->
+    <rect x="342" y="8" width="316" height="224" rx="12" fill="#0d1117" stroke="#ff4fa3" stroke-width="2"/>
+    <text x="500" text-anchor="middle" y="42" fill="#f0f6fc" font-size="22" font-weight="700">Expense Tracker</text>
+    <text x="500" text-anchor="middle" y="76" fill="#8b949e" font-size="15">Turns bank, card and UPI</text>
+    <text x="500" text-anchor="middle" y="96" fill="#8b949e" font-size="15">alerts from email and SMS</text>
+    <text x="500" text-anchor="middle" y="116" fill="#8b949e" font-size="15">into categorized spending.</text>
+    <text x="500" text-anchor="middle" y="136" fill="#8b949e" font-size="15">Self-hosted.</text>
+    <text x="500" text-anchor="middle" y="190" fill="#ff8fc4" font-size="13" font-family="Menlo, Consolas, monospace">Python · FastAPI</text>
+    <text x="500" text-anchor="middle" y="208" fill="#ff8fc4" font-size="13" font-family="Menlo, Consolas, monospace">PostgreSQL · Docker</text>
+    <!-- card 3 -->
+    <rect x="676" y="8" width="316" height="224" rx="12" fill="#0d1117" stroke="#ff4fa3" stroke-width="2"/>
+    <text x="834" text-anchor="middle" y="42" fill="#f0f6fc" font-size="22" font-weight="700">Flight Price Tracker</text>
+    <text x="834" text-anchor="middle" y="76" fill="#8b949e" font-size="15">Price-drop alerts that</text>
+    <text x="834" text-anchor="middle" y="96" fill="#8b949e" font-size="15">stay within a ~100-calls</text>
+    <text x="834" text-anchor="middle" y="116" fill="#8b949e" font-size="15">per month API quota.</text>
+    <text x="834" text-anchor="middle" y="190" fill="#ff8fc4" font-size="13" font-family="Menlo, Consolas, monospace">Python · FastAPI</text>
+    <text x="834" text-anchor="middle" y="208" fill="#ff8fc4" font-size="13" font-family="Menlo, Consolas, monospace">Alembic · GitHub Actions</text>
+  </g>
+</svg>
