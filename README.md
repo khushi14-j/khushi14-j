@@ -2,10 +2,7 @@
 
 <img src="assets/header-animated.svg" width="100%" alt="Khushi Jain, Backend & AI Engineer at Ola" />
 
-<img src="https://img.shields.io/badge/IIT_(BHU)-B.Tech_EE_'25-161b22?style=for-the-badge&labelColor=0d1117&color=f59e0b" alt="IIT BHU, B.Tech EE 2025" />
-
-<a href="https://linkedin.com/in/khushijain"><img src="https://img.shields.io/badge/LinkedIn-khushijain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-<a href="mailto:khushijain131415@gmail.com"><img src="https://img.shields.io/badge/Email-khushijain131415-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+<img src="https://img.shields.io/badge/IIT_(BHU)-B.Tech_EE_'25-161b22?style=for-the-badge&labelColor=0d1117&color=f59e0b" alt="IIT BHU, B.Tech EE 2025" /> <a href="https://linkedin.com/in/khushijain"><img src="https://img.shields.io/badge/LinkedIn-khushijain-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a> <a href="mailto:khushijain131415@gmail.com"><img src="https://img.shields.io/badge/Email-khushijain131415-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 
 </div>
 
