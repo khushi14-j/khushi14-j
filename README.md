@@ -1,8 +1,6 @@
 <div align="center">
 
-# Khushi Jain
-
-### Backend & AI Engineer
+<img src="assets/header-animated.svg" width="100%" alt="Khushi Jain, Backend & AI Engineer at Ola" />
 
 <img src="https://img.shields.io/badge/IIT_(BHU)-B.Tech_EE_'25-161b22?style=for-the-badge&labelColor=0d1117&color=f59e0b" alt="IIT BHU, B.Tech EE 2025" />
 
