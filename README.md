@@ -16,7 +16,7 @@
 
 ## 🧰 Stack
 
-**AI & agents:** ![LangGraph](https://img.shields.io/badge/-%20-161b22?style=flat-square&logo=langchain&logoColor=white&labelColor=0d1117) ![MCP](https://img.shields.io/badge/MCP-161b22?style=flat-square&labelColor=0d1117) ![RAG](https://img.shields.io/badge/RAG-161b22?style=flat-square&labelColor=0d1117) ![pgvector](https://img.shields.io/badge/-%20-161b22?style=flat-square&logo=postgresql&logoColor=white&labelColor=0d1117)
+**AI & agents:** <img src="https://cdn.simpleicons.org/langchain/ffffff" alt="LangGraph" height="26" title="LangGraph" /> <img src="https://img.shields.io/badge/MCP-161b22?style=flat-square&labelColor=0d1117" alt="MCP" /> <img src="https://img.shields.io/badge/RAG-161b22?style=flat-square&labelColor=0d1117" alt="RAG" /> <img src="https://cdn.simpleicons.org/postgresql/ffffff" alt="pgvector (PostgreSQL)" height="26" title="pgvector on PostgreSQL" />
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0d1117) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white&labelColor=0d1117) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=0d1117) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=0d1117) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white&labelColor=0d1117)
 
